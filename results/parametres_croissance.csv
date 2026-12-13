@@ -1,0 +1,5 @@
+souche,temperature,n,DO600_moy,DO600_max
+Mutant,30,6,0.5167,1.28
+Mutant,37,6,0.6633,1.54
+WT,30,6,0.7317,1.62
+WT,37,6,1.05,2.05
